@@ -2,12 +2,12 @@
 #include <WiFi.h>
 
 // WiFi credentials
-const char* ssid = "Wokwi-GUEST";
-const char* password = "";
+const char* ssid = "Hiraaaa";
+const char* password = "hira7095";
 
 // Static IP configuration
-IPAddress local_IP(10, 10, 0, 50);
-IPAddress gateway(10, 10, 0, 1);
+IPAddress local_IP(10, 151, 79, 208);
+IPAddress gateway(10, 151, 79, 100);
 IPAddress subnet(255, 255, 255, 0);
 
 // DNS addresses
